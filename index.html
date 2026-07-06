@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Quiz App</title>
+  <link rel="stylesheet" href="quizApp.css" />
+</head>
+
+<body>
+  <div class="main">
+
+    <!-- Heading -->
+    <div class="heading">
+      <h1>Mini Quiz App</h1>
+    </div>
+
+    <!-- Top information -->
+    <div class="top-info">
+      <p id="question-count">Question 1 of 5</p>
+
+      <p id="score">Score : 0</p>
+    </div>
+
+    <!-- Question section -->
+    <div class="question-area">
+      <h3 id="question"> <!-- Question will appear here--> </h3>
+    </div>
+
+    <!-- Options section -->
+    <div id="options">
+      <button class="option-btn"></button>
+
+      <button class="option-btn"></button>
+
+      <button class="option-btn"></button>
+
+      <button class="option-btn"></button>
+    </div>
+
+    <!-- Navigation buttons -->
+
+    <div class="buttons">
+      <button id="previous-btn">Previous</button>
+      <button id="next-btn">Next</button>
+    </div>
+
+    <!-- Finished Screen --->
+    <div class="result-box">
+      <p class="final-score"></p>
+      <p class="message"></p>
+      <button id="restart-btn"> Restart Quiz</button>
+    </div>
+
+  </div>
+
+  </div>
+  <script src="quizApp.js"></script>
+</body>
+
+</html>

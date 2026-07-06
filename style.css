@@ -1,0 +1,145 @@
+/* Remove default browser spacing */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Center the quiz card */
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background-color: #f2f5f9;
+}
+
+/* Main card */
+
+.main {
+  width: 500px;
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+
+.heading h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Question count and score */
+
+.top-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Question */
+
+.question-area {
+  margin-bottom: 20px;
+}
+
+.question-area h2 {
+  font-size: 22px;
+}
+
+/* Options */
+
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+/* Option buttons */
+
+#options button {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #e8ecf1;
+  transition: 0.3s;
+}
+.option-btn {
+  width: 100%;
+  border: 2px solid transparent; /* already reserve space */
+  transition: border-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+/* Hover effect */
+
+#options button:hover {
+  background-color: #d6def7;
+}
+
+/* Previous and Next buttons */
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.buttons button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  background-color: #4f46e5;
+  color: white;
+}
+
+/* Hover effect */
+
+.buttons button:hover {
+  opacity: 0.9;
+}
+
+/* Final Result UI */
+
+.result-box {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.result-box h2 {
+  margin-bottom: 20px;
+}
+
+.final-score {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.message {
+  color: gray;
+  margin-bottom: 25px;
+}
+
+#restart-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  background-color: #4f46e5;
+  color: white;
+}
+
+#restart-btn:hover {
+  opacity: 0.9;
+}
